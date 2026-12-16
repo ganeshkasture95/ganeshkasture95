@@ -12,8 +12,8 @@
   </defs>
   <g clip-path="url(#pond)">
     <rect width="880" height="300" fill="url(#water)"/>
-    <ellipse cx="786" cy="207" rx="6.9" ry="4.8" fill="#0d3b52" opacity="0.34"/><ellipse cx="549" cy="29" rx="4.3" ry="4.2" fill="#0d3b52" opacity="0.42"/><ellipse cx="58" cy="8" rx="4.7" ry="3.5" fill="#0d3b52" opacity="0.41"/><ellipse cx="41" cy="220" rx="7.9" ry="5.3" fill="#0d3b52" opacity="0.26"/><ellipse cx="669" cy="206" rx="5.9" ry="5.0" fill="#0d3b52" opacity="0.38"/><ellipse cx="763" cy="12" rx="9.9" ry="5.6" fill="#0d3b52" opacity="0.29"/><ellipse cx="461" cy="27" rx="6.3" ry="3.2" fill="#0d3b52" opacity="0.42"/><ellipse cx="826" cy="226" rx="4.8" ry="3.6" fill="#0d3b52" opacity="0.25"/><ellipse cx="697" cy="107" rx="10.3" ry="6.8" fill="#0d3b52" opacity="0.26"/><ellipse cx="278" cy="102" rx="9.2" ry="5.1" fill="#0d3b52" opacity="0.38"/><ellipse cx="8" cy="91" rx="5.4" ry="5.7" fill="#0d3b52" opacity="0.33"/><ellipse cx="307" cy="56" rx="9.5" ry="6.1" fill="#0d3b52" opacity="0.30"/><ellipse cx="416" cy="139" rx="9.5" ry="3.3" fill="#0d3b52" opacity="0.26"/><ellipse cx="306" cy="74" rx="6.3" ry="5.6" fill="#0d3b52" opacity="0.28"/><ellipse cx="22" cy="89" rx="9.6" ry="5.4" fill="#0d3b52" opacity="0.53"/><ellipse cx="690" cy="46" rx="6.3" ry="5.3" fill="#0d3b52" opacity="0.50"/><ellipse cx="195" cy="65" rx="6.1" ry="4.9" fill="#0d3b52" opacity="0.55"/><ellipse cx="866" cy="143" rx="8.7" ry="6.6" fill="#0d3b52" opacity="0.49"/><ellipse cx="657" cy="56" rx="4.4" ry="5.2" fill="#0d3b52" opacity="0.44"/><ellipse cx="310" cy="38" rx="4.3" ry="4.0" fill="#0d3b52" opacity="0.52"/><ellipse cx="575" cy="19" rx="5.5" ry="4.2" fill="#0d3b52" opacity="0.51"/><ellipse cx="33" cy="139" rx="8.3" ry="3.3" fill="#0d3b52" opacity="0.31"/><ellipse cx="710" cy="177" rx="7.7" ry="6.4" fill="#0d3b52" opacity="0.52"/><ellipse cx="476" cy="75" rx="7.3" ry="4.3" fill="#0d3b52" opacity="0.54"/><ellipse cx="357" cy="190" rx="5.5" ry="5.8" fill="#0d3b52" opacity="0.50"/><ellipse cx="625" cy="2" rx="5.2" ry="4.0" fill="#0d3b52" opacity="0.46"/><ellipse cx="444" cy="220" rx="4.6" ry="5.6" fill="#0d3b52" opacity="0.46"/><ellipse cx="588" cy="7" rx="7.2" ry="6.6" fill="#0d3b52" opacity="0.37"/><ellipse cx="156" cy="153" rx="9.3" ry="4.9" fill="#0d3b52" opacity="0.53"/><ellipse cx="298" cy="131" rx="8.8" ry="6.4" fill="#0d3b52" opacity="0.43"/><ellipse cx="203" cy="107" rx="8.7" ry="5.7" fill="#0d3b52" opacity="0.25"/><ellipse cx="64" cy="115" rx="9.1" ry="5.9" fill="#0d3b52" opacity="0.44"/><ellipse cx="795" cy="161" rx="5.3" ry="5.3" fill="#0d3b52" opacity="0.35"/><ellipse cx="299" cy="140" rx="4.9" ry="6.6" fill="#0d3b52" opacity="0.34"/><ellipse cx="34" cy="30" rx="5.6" ry="4.3" fill="#0d3b52" opacity="0.30"/><ellipse cx="99" cy="213" rx="8.1" ry="6.0" fill="#0d3b52" opacity="0.34"/><ellipse cx="597" cy="193" rx="7.5" ry="6.2" fill="#0d3b52" opacity="0.44"/><ellipse cx="676" cy="124" rx="5.9" ry="5.9" fill="#0d3b52" opacity="0.47"/><ellipse cx="372" cy="120" rx="8.7" ry="5.2" fill="#0d3b52" opacity="0.34"/><ellipse cx="829" cy="243" rx="8.0" ry="6.5" fill="#0d3b52" opacity="0.53"/><ellipse cx="346" cy="51" rx="7.1" ry="4.8" fill="#0d3b52" opacity="0.54"/><ellipse cx="22" cy="1" rx="5.2" ry="4.2" fill="#0d3b52" opacity="0.33"/><ellipse cx="396" cy="184" rx="7.6" ry="3.4" fill="#0d3b52" opacity="0.44"/><ellipse cx="536" cy="247" rx="10.7" ry="3.2" fill="#0d3b52" opacity="0.50"/><ellipse cx="536" cy="123" rx="8.6" ry="5.0" fill="#0d3b52" opacity="0.33"/>
-    <path d="M215.7213109829683,250 q11,-30 0,-44" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 215.7213109829683 250;4 215.7213109829683 250;-4 215.7213109829683 250" dur="3.0s" repeatCount="indefinite"/></path><path d="M163.1012067782485,250 q9,-30 0,-47" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 163.1012067782485 250;4 163.1012067782485 250;-4 163.1012067782485 250" dur="3.0s" repeatCount="indefinite"/></path><path d="M100.36905594997974,250 q9,-30 0,-41" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 100.36905594997974 250;4 100.36905594997974 250;-4 100.36905594997974 250" dur="5.3s" repeatCount="indefinite"/></path><path d="M568.0436011628054,250 q13,-30 0,-47" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 568.0436011628054 250;4 568.0436011628054 250;-4 568.0436011628054 250" dur="4.6s" repeatCount="indefinite"/></path><path d="M693.0292231105778,250 q-11,-30 0,-32" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 693.0292231105778 250;4 693.0292231105778 250;-4 693.0292231105778 250" dur="5.9s" repeatCount="indefinite"/></path><path d="M539.0273185385117,250 q10,-30 0,-32" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 539.0273185385117 250;4 539.0273185385117 250;-4 539.0273185385117 250" dur="4.2s" repeatCount="indefinite"/></path><path d="M327.34864200164,250 q-7,-30 0,-47" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 327.34864200164 250;4 327.34864200164 250;-4 327.34864200164 250" dur="5.9s" repeatCount="indefinite"/></path><path d="M313.23701019141424,250 q6,-30 0,-28" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 313.23701019141424 250;4 313.23701019141424 250;-4 313.23701019141424 250" dur="3.8s" repeatCount="indefinite"/></path><path d="M413.3057342805979,250 q-10,-30 0,-27" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 413.3057342805979 250;4 413.3057342805979 250;-4 413.3057342805979 250" dur="5.6s" repeatCount="indefinite"/></path><path d="M287.8303668202331,250 q-2,-30 0,-56" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 287.8303668202331 250;4 287.8303668202331 250;-4 287.8303668202331 250" dur="5.3s" repeatCount="indefinite"/></path><path d="M77.54492828831789,250 q-10,-30 0,-27" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 77.54492828831789 250;4 77.54492828831789 250;-4 77.54492828831789 250" dur="5.9s" repeatCount="indefinite"/></path><path d="M676.2310953431685,250 q2,-30 0,-59" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 676.2310953431685 250;4 676.2310953431685 250;-4 676.2310953431685 250" dur="3.2s" repeatCount="indefinite"/></path><path d="M95.36573049500313,250 q-13,-30 0,-28" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 95.36573049500313 250;4 95.36573049500313 250;-4 95.36573049500313 250" dur="4.3s" repeatCount="indefinite"/></path><path d="M20.306428597188226,250 q0,-30 0,-48" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 20.306428597188226 250;4 20.306428597188226 250;-4 20.306428597188226 250" dur="5.6s" repeatCount="indefinite"/></path>
+    <ellipse cx="861" cy="213" rx="6.6" ry="5.4" fill="#0d3b52" opacity="0.49"/><ellipse cx="660" cy="116" rx="5.2" ry="3.4" fill="#0d3b52" opacity="0.41"/><ellipse cx="407" cy="210" rx="5.2" ry="6.8" fill="#0d3b52" opacity="0.33"/><ellipse cx="406" cy="46" rx="10.7" ry="6.0" fill="#0d3b52" opacity="0.31"/><ellipse cx="597" cy="81" rx="4.1" ry="4.0" fill="#0d3b52" opacity="0.29"/><ellipse cx="448" cy="138" rx="10.0" ry="4.4" fill="#0d3b52" opacity="0.25"/><ellipse cx="19" cy="75" rx="6.9" ry="5.9" fill="#0d3b52" opacity="0.53"/><ellipse cx="713" cy="87" rx="7.8" ry="4.1" fill="#0d3b52" opacity="0.43"/><ellipse cx="809" cy="34" rx="7.6" ry="5.8" fill="#0d3b52" opacity="0.52"/><ellipse cx="180" cy="187" rx="4.5" ry="4.6" fill="#0d3b52" opacity="0.43"/><ellipse cx="612" cy="35" rx="10.2" ry="5.4" fill="#0d3b52" opacity="0.45"/><ellipse cx="143" cy="85" rx="9.8" ry="5.1" fill="#0d3b52" opacity="0.53"/><ellipse cx="607" cy="52" rx="10.5" ry="4.1" fill="#0d3b52" opacity="0.26"/><ellipse cx="336" cy="171" rx="9.0" ry="4.8" fill="#0d3b52" opacity="0.34"/><ellipse cx="62" cy="62" rx="6.8" ry="5.4" fill="#0d3b52" opacity="0.33"/><ellipse cx="556" cy="61" rx="7.7" ry="6.0" fill="#0d3b52" opacity="0.28"/><ellipse cx="699" cy="87" rx="7.0" ry="7.0" fill="#0d3b52" opacity="0.54"/><ellipse cx="557" cy="20" rx="4.1" ry="5.1" fill="#0d3b52" opacity="0.32"/><ellipse cx="51" cy="130" rx="7.3" ry="5.1" fill="#0d3b52" opacity="0.52"/><ellipse cx="217" cy="31" rx="6.8" ry="6.2" fill="#0d3b52" opacity="0.33"/><ellipse cx="794" cy="99" rx="7.7" ry="4.6" fill="#0d3b52" opacity="0.30"/><ellipse cx="763" cy="130" rx="7.8" ry="6.0" fill="#0d3b52" opacity="0.53"/><ellipse cx="182" cy="160" rx="6.4" ry="3.9" fill="#0d3b52" opacity="0.43"/><ellipse cx="797" cy="17" rx="5.3" ry="5.8" fill="#0d3b52" opacity="0.52"/><ellipse cx="136" cy="94" rx="9.2" ry="6.3" fill="#0d3b52" opacity="0.39"/><ellipse cx="527" cy="54" rx="5.5" ry="4.7" fill="#0d3b52" opacity="0.27"/><ellipse cx="156" cy="208" rx="5.7" ry="5.6" fill="#0d3b52" opacity="0.31"/><ellipse cx="605" cy="218" rx="4.5" ry="6.5" fill="#0d3b52" opacity="0.29"/><ellipse cx="226" cy="241" rx="5.0" ry="3.7" fill="#0d3b52" opacity="0.37"/><ellipse cx="515" cy="29" rx="6.6" ry="5.5" fill="#0d3b52" opacity="0.29"/><ellipse cx="80" cy="53" rx="5.7" ry="4.5" fill="#0d3b52" opacity="0.44"/><ellipse cx="479" cy="87" rx="5.2" ry="4.1" fill="#0d3b52" opacity="0.48"/><ellipse cx="461" cy="80" rx="10.3" ry="3.2" fill="#0d3b52" opacity="0.33"/><ellipse cx="791" cy="138" rx="8.5" ry="4.8" fill="#0d3b52" opacity="0.34"/><ellipse cx="96" cy="158" rx="8.4" ry="4.9" fill="#0d3b52" opacity="0.46"/><ellipse cx="580" cy="24" rx="4.9" ry="5.3" fill="#0d3b52" opacity="0.46"/><ellipse cx="226" cy="196" rx="8.6" ry="5.0" fill="#0d3b52" opacity="0.50"/><ellipse cx="244" cy="226" rx="7.1" ry="3.2" fill="#0d3b52" opacity="0.40"/><ellipse cx="803" cy="105" rx="4.8" ry="5.0" fill="#0d3b52" opacity="0.35"/><ellipse cx="418" cy="208" rx="7.7" ry="6.4" fill="#0d3b52" opacity="0.42"/><ellipse cx="187" cy="75" rx="7.9" ry="6.3" fill="#0d3b52" opacity="0.41"/><ellipse cx="752" cy="80" rx="5.1" ry="4.2" fill="#0d3b52" opacity="0.42"/><ellipse cx="799" cy="248" rx="9.8" ry="4.8" fill="#0d3b52" opacity="0.48"/><ellipse cx="738" cy="164" rx="6.6" ry="5.2" fill="#0d3b52" opacity="0.48"/><ellipse cx="76" cy="175" rx="9.9" ry="5.6" fill="#0d3b52" opacity="0.48"/>
+    <path d="M417.3882513599554,250 q-7,-30 0,-58" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 417.3882513599554 250;4 417.3882513599554 250;-4 417.3882513599554 250" dur="4.6s" repeatCount="indefinite"/></path><path d="M506.6909169903119,250 q-8,-30 0,-35" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 506.6909169903119 250;4 506.6909169903119 250;-4 506.6909169903119 250" dur="4.4s" repeatCount="indefinite"/></path><path d="M337.7344110674868,250 q10,-30 0,-44" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 337.7344110674868 250;4 337.7344110674868 250;-4 337.7344110674868 250" dur="3.3s" repeatCount="indefinite"/></path><path d="M401.25014468021203,250 q0,-30 0,-26" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 401.25014468021203 250;4 401.25014468021203 250;-4 401.25014468021203 250" dur="4.2s" repeatCount="indefinite"/></path><path d="M841.8382749151367,250 q2,-30 0,-52" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 841.8382749151367 250;4 841.8382749151367 250;-4 841.8382749151367 250" dur="3.1s" repeatCount="indefinite"/></path><path d="M833.8134248774924,250 q-11,-30 0,-47" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 833.8134248774924 250;4 833.8134248774924 250;-4 833.8134248774924 250" dur="3.0s" repeatCount="indefinite"/></path><path d="M354.2877254074117,250 q1,-30 0,-57" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 354.2877254074117 250;4 354.2877254074117 250;-4 354.2877254074117 250" dur="5.0s" repeatCount="indefinite"/></path><path d="M608.7435915190566,250 q-3,-30 0,-52" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 608.7435915190566 250;4 608.7435915190566 250;-4 608.7435915190566 250" dur="4.2s" repeatCount="indefinite"/></path><path d="M838.1943695867532,250 q10,-30 0,-28" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 838.1943695867532 250;4 838.1943695867532 250;-4 838.1943695867532 250" dur="3.7s" repeatCount="indefinite"/></path><path d="M854.050602822804,250 q-12,-30 0,-54" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 854.050602822804 250;4 854.050602822804 250;-4 854.050602822804 250" dur="3.7s" repeatCount="indefinite"/></path><path d="M422.9441191226466,250 q-9,-30 0,-29" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 422.9441191226466 250;4 422.9441191226466 250;-4 422.9441191226466 250" dur="3.1s" repeatCount="indefinite"/></path><path d="M149.57356131947267,250 q-11,-30 0,-26" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 149.57356131947267 250;4 149.57356131947267 250;-4 149.57356131947267 250" dur="4.6s" repeatCount="indefinite"/></path><path d="M422.94053835479156,250 q-3,-30 0,-55" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 422.94053835479156 250;4 422.94053835479156 250;-4 422.94053835479156 250" dur="3.6s" repeatCount="indefinite"/></path><path d="M721.8167314749056,250 q-8,-30 0,-58" stroke="#1d6b56" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><animateTransform attributeName="transform" type="rotate" values="-4 721.8167314749056 250;4 721.8167314749056 250;-4 721.8167314749056 250" dur="3.5s" repeatCount="indefinite"/></path>
     
   <g>
     <g transform="scale(1.60)">
@@ -22,100 +22,16 @@
       </g>
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.00s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#e88a3a" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#e88a3a" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#c96a20" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.50s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
-        <clipPath id="b0"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b0)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="11.1s" begin="-2.9s" repeatCount="indefinite" rotate="auto" path="M477.7,146.0 C437.6,144.2 390.8,125.9 370.4,111.3 C350.0,96.6 330.9,66.9 355.3,57.9 C379.8,48.9 474.6,53.5 517.2,57.3 C559.9,61.0 595.6,69.4 611.3,80.3 C626.9,91.1 633.3,111.3 611.0,122.3 C588.7,133.2 517.8,147.9 477.7,146.0Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.52)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.04s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#e88a3a" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#e88a3a" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#c96a20" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.52s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
-        <clipPath id="b1"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b1)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="22.1s" begin="-17.5s" repeatCount="indefinite" rotate="auto" path="M62.3,76.7 C86.0,64.2 229.8,59.0 291.3,62.3 C352.7,65.6 415.7,79.9 430.8,96.4 C445.8,112.8 428.5,154.3 381.5,161.1 C334.6,167.8 202.4,151.2 149.1,137.1 C95.9,123.0 38.6,89.1 62.3,76.7Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.43)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.08s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.54s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b2"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b2)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="21.1s" begin="-5.8s" repeatCount="indefinite" rotate="auto" path="M217.7,156.2 C273.8,149.2 400.4,140.9 457.1,145.3 C513.8,149.7 553.6,169.9 557.9,182.3 C562.3,194.8 542.5,212.4 483.2,220.0 C423.9,227.6 262.6,233.6 202.2,228.1 C141.8,222.6 118.3,198.9 120.9,186.9 C123.5,174.9 161.7,163.1 217.7,156.2Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.34)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.13s" repeatCount="indefinite"/>
         <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
         <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
         <g transform="translate(-14,0)">
           <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#e8492f" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.57s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.50s" repeatCount="indefinite"/>
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b3"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b3)">
+        <clipPath id="b0"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b0)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#e8492f"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
@@ -125,81 +41,25 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="22.1s" begin="-3.8s" repeatCount="indefinite" rotate="auto" path="M677.6,140.9 C625.0,131.8 485.4,131.0 436.8,140.9 C388.2,150.7 377.8,183.4 386.0,199.9 C394.2,216.4 435.5,233.3 486.2,240.0 C536.9,246.7 646.0,247.4 690.3,240.0 C734.6,232.6 754.1,211.9 752.0,195.4 C749.9,178.9 730.1,150.0 677.6,140.9Z"/>
+    <animateMotion dur="17.3s" begin="-2.1s" repeatCount="indefinite" rotate="auto" path="M711.6,187.3 C653.3,197.1 549.4,202.3 500.4,194.6 C451.5,187.0 428.2,158.0 417.7,141.3 C407.2,124.6 412.4,108.9 437.6,94.5 C462.8,80.1 517.4,57.2 569.1,54.7 C620.7,52.2 700.7,66.1 747.5,79.7 C794.4,93.3 856.0,118.2 850.0,136.1 C844.0,154.1 769.8,177.6 711.6,187.3Z"/>
   </g>
   <g>
-    <g transform="scale(1.34)">
+    <g transform="scale(1.52)">
       <g class="shadow" transform="translate(3,5)" opacity=".22">
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.13s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.57s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b4"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b4)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="15.8s" begin="-14.2s" repeatCount="indefinite" rotate="auto" path="M704.7,240.0 C729.3,224.6 750.5,166.1 738.4,142.7 C726.2,119.3 661.8,97.3 631.9,99.9 C602.1,102.4 566.2,135.1 559.4,157.7 C552.5,180.3 566.6,221.7 590.8,235.4 C615.0,249.1 680.1,255.4 704.7,240.0Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.28)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.16s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.58s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b5"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b5)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="10.2s" begin="-0.5s" repeatCount="indefinite" rotate="auto" path="M430.6,240.0 C452.7,241.2 482.1,244.2 504.3,240.0 C526.6,235.8 560.7,229.0 564.0,214.7 C567.3,200.4 544.4,163.5 524.1,154.1 C503.8,144.8 469.7,155.6 442.4,158.5 C415.0,161.4 371.8,158.9 360.0,171.3 C348.3,183.7 359.9,221.3 371.7,232.8 C383.4,244.2 408.5,238.8 430.6,240.0Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.22)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.19s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.04s" repeatCount="indefinite"/>
         <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
         <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
         <g transform="translate(-14,0)">
           <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#fbfaf6" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.60s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.52s" repeatCount="indefinite"/>
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b6"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b6)">
+        <clipPath id="b1"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b1)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#fbfaf6"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
@@ -209,7 +69,147 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="9.7s" begin="-9.1s" repeatCount="indefinite" rotate="auto" path="M531.5,179.5 C566.2,175.8 608.6,148.8 616.7,132.4 C624.9,116.1 600.9,92.4 580.3,81.4 C559.7,70.4 522.6,64.6 493.1,66.4 C463.6,68.2 417.6,77.6 403.5,92.4 C389.4,107.1 387.3,140.4 408.6,154.9 C429.9,169.5 496.8,183.3 531.5,179.5Z"/>
+    <animateMotion dur="24.3s" begin="-13.1s" repeatCount="indefinite" rotate="auto" path="M677.3,78.5 C708.7,94.6 702.9,131.8 698.2,157.8 C693.4,183.9 686.1,221.5 649.0,234.8 C612.0,248.2 525.8,246.3 475.9,237.8 C426.0,229.4 364.3,205.9 349.4,184.2 C334.5,162.5 359.7,128.1 386.4,107.6 C413.2,87.1 461.3,66.0 509.8,61.2 C558.3,56.3 645.9,62.4 677.3,78.5Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.43)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.08s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.54s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
+        <clipPath id="b2"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b2)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="21.8s" begin="-4.1s" repeatCount="indefinite" rotate="auto" path="M355.9,101.7 C398.2,86.7 471.4,62.9 529.7,65.7 C588.1,68.4 687.1,96.6 706.2,118.3 C725.3,140.1 691.2,183.8 644.2,196.4 C597.2,208.9 485.6,200.4 424.2,193.7 C362.7,186.9 286.9,171.2 275.5,155.8 C264.1,140.5 313.5,116.8 355.9,101.7Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.34)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.13s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#e88a3a" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#e88a3a" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#c96a20" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.57s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
+        <clipPath id="b3"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b3)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="23.2s" begin="-7.4s" repeatCount="indefinite" rotate="auto" path="M291.8,177.1 C297.0,199.5 347.2,230.3 396.7,240.0 C446.2,249.7 544.5,248.4 589.0,235.3 C633.4,222.3 670.2,183.9 663.6,161.5 C657.0,139.1 599.2,110.2 549.4,100.8 C499.7,91.5 408.1,92.7 365.1,105.4 C322.2,118.1 286.5,154.7 291.8,177.1Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.34)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.13s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.57s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b4"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b4)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="25.1s" begin="-19.2s" repeatCount="indefinite" rotate="auto" path="M486.3,226.1 C447.4,214.9 394.3,187.9 401.0,172.8 C407.6,157.6 482.4,145.9 526.0,135.3 C569.5,124.6 628.2,104.9 662.2,109.0 C696.3,113.0 712.5,142.3 730.3,159.4 C748.1,176.6 785.2,198.3 769.2,211.7 C753.3,225.2 681.7,237.6 634.5,240.0 C587.4,242.4 525.2,237.3 486.3,226.1Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.28)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.16s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.58s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b5"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b5)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="20.3s" begin="-16.9s" repeatCount="indefinite" rotate="auto" path="M689.4,97.5 C622.1,96.0 494.7,107.1 446.2,117.6 C397.6,128.1 377.9,145.6 397.9,160.5 C417.9,175.4 490.7,202.3 566.1,206.7 C641.5,211.2 802.7,200.5 850.0,187.1 C897.3,173.7 876.8,141.3 850.0,126.4 C823.2,111.5 756.7,99.0 689.4,97.5Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.22)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.19s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.60s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b6"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b6)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="13.9s" begin="-11.7s" repeatCount="indefinite" rotate="auto" path="M516.2,212.3 C510.4,230.2 477.5,235.4 439.3,240.0 C401.1,244.6 325.0,241.4 287.1,240.0 C249.2,238.6 228.6,243.5 212.1,231.5 C195.5,219.5 172.4,186.4 187.9,167.9 C203.3,149.3 257.0,125.9 304.7,120.0 C352.5,114.2 439.0,117.3 474.2,132.7 C509.5,148.1 522.0,194.4 516.2,212.3Z"/>
   </g>
   <g>
     <g transform="scale(1.22)">
@@ -237,63 +237,7 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="14.3s" begin="-10.4s" repeatCount="indefinite" rotate="auto" path="M296.8,100.8 C275.7,109.8 269.6,152.5 267.1,175.7 C264.6,198.9 264.7,229.3 281.9,240.0 C299.1,250.7 345.7,243.3 370.3,240.0 C394.9,236.7 411.8,234.1 429.7,220.2 C447.6,206.3 483.9,173.1 477.8,156.6 C471.8,140.2 423.6,130.7 393.4,121.4 C363.3,112.1 317.8,91.7 296.8,100.8Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.15)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.23s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.61s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
-        <clipPath id="b8"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b8)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="22.7s" begin="-21.3s" repeatCount="indefinite" rotate="auto" path="M654.5,185.8 C712.0,192.0 817.4,176.7 850.0,158.3 C882.6,139.8 886.5,94.8 850.0,75.1 C813.5,55.4 688.4,32.3 630.9,40.1 C573.4,47.8 501.0,97.2 504.9,121.5 C508.9,145.7 597.0,179.7 654.5,185.8Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.15)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.23s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.61s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b9"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b9)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="14.7s" begin="-7.8s" repeatCount="indefinite" rotate="auto" path="M307.7,89.3 C302.2,107.1 304.0,134.7 316.1,152.6 C328.2,170.5 360.5,198.2 380.1,196.8 C399.6,195.5 420.4,162.8 433.4,144.5 C446.4,126.2 461.2,105.5 458.1,87.0 C455.1,68.6 433.2,40.6 415.1,33.7 C396.9,26.8 367.0,36.4 349.1,45.6 C331.2,54.9 313.2,71.4 307.7,89.3Z"/>
+    <animateMotion dur="13.3s" begin="-8.3s" repeatCount="indefinite" rotate="auto" path="M190.2,216.0 C227.0,214.9 282.4,199.9 297.3,188.1 C312.3,176.3 303.6,157.2 279.8,145.2 C256.0,133.1 188.3,113.8 154.6,115.8 C120.8,117.8 90.4,144.0 77.4,157.1 C64.3,170.2 57.5,184.5 76.3,194.4 C95.1,204.2 153.4,217.0 190.2,216.0Z"/>
   </g>
   <g>
     <g transform="scale(1.15)">
@@ -310,8 +254,8 @@
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
-        <clipPath id="b10"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b10)">
+        <clipPath id="b8"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b8)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
@@ -321,25 +265,25 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="44.3s" begin="-26.6s" repeatCount="indefinite" rotate="auto" path="M172.1,53.5 C235.9,42.7 420.1,46.4 520.6,53.5 C621.0,60.7 782.5,83.9 774.5,96.3 C766.5,108.7 578.7,124.2 472.5,127.9 C366.3,131.6 187.3,130.9 137.2,118.5 C87.2,106.1 108.2,64.3 172.1,53.5Z"/>
+    <animateMotion dur="14.2s" begin="-6.1s" repeatCount="indefinite" rotate="auto" path="M562.6,158.7 C533.4,153.9 502.7,144.6 496.7,134.1 C490.8,123.6 500.6,102.0 526.9,96.0 C553.2,90.0 620.4,92.5 654.5,97.9 C688.6,103.3 728.6,117.4 731.5,128.3 C734.5,139.1 700.3,157.9 672.2,163.0 C644.0,168.0 591.9,163.5 562.6,158.7Z"/>
   </g>
   <g>
-    <g transform="scale(1.07)">
+    <g transform="scale(1.15)">
       <g class="shadow" transform="translate(3,5)" opacity=".22">
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.27s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.23s" repeatCount="indefinite"/>
         <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
         <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
         <g transform="translate(-14,0)">
           <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.63s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.61s" repeatCount="indefinite"/>
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b11"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b11)">
+        <clipPath id="b9"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b9)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
@@ -349,7 +293,35 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="23.7s" begin="-3.1s" repeatCount="indefinite" rotate="auto" path="M30.0,34.8 C-10.2,40.7 28.1,70.3 30.0,84.2 C31.9,98.1 -5.0,111.3 41.4,118.1 C87.8,124.8 233.0,130.9 308.6,124.9 C384.2,118.9 501.4,94.8 495.2,82.2 C488.9,69.5 348.7,56.8 271.2,48.9 C193.7,41.0 70.2,28.9 30.0,34.8Z"/>
+    <animateMotion dur="14.7s" begin="-1.6s" repeatCount="indefinite" rotate="auto" path="M614.2,146.3 C622.5,136.4 605.4,124.8 590.5,116.1 C575.7,107.3 550.2,95.3 525.0,93.8 C499.9,92.4 460.9,100.9 439.7,107.3 C418.5,113.7 398.5,123.3 397.8,132.2 C397.0,141.1 411.3,153.3 435.2,160.5 C459.1,167.7 511.1,177.7 540.9,175.3 C570.7,173.0 605.9,156.1 614.2,146.3Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.15)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.23s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.61s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b10"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b10)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="28.1s" begin="-17.6s" repeatCount="indefinite" rotate="auto" path="M46.8,130.0 C10.8,144.3 11.7,172.7 30.0,187.3 C48.3,201.8 95.7,213.9 156.7,217.4 C217.7,220.9 358.7,219.8 395.9,208.2 C433.0,196.7 404.6,165.8 379.6,147.9 C354.6,130.1 301.4,104.4 245.9,101.4 C190.4,98.4 82.8,115.7 46.8,130.0Z"/>
   </g>
   <g>
     <g transform="scale(1.07)">
@@ -358,16 +330,100 @@
       </g>
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.27s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#e88a3a" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#e88a3a" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#c96a20" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.63s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
+        <clipPath id="b11"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b11)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="25.3s" begin="-4.5s" repeatCount="indefinite" rotate="auto" path="M774.5,223.6 C710.3,232.6 536.0,208.5 465.0,189.6 C394.1,170.6 314.3,127.6 348.6,109.7 C382.9,91.8 587.2,77.8 670.8,82.1 C754.3,86.4 832.7,111.9 850.0,135.5 C867.3,159.1 838.6,214.6 774.5,223.6Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.07)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.27s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.63s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b12"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b12)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="21.5s" begin="-0.7s" repeatCount="indefinite" rotate="auto" path="M153.0,142.6 C98.6,147.2 31.3,177.6 31.0,193.8 C30.6,210.0 100.6,235.3 151.1,240.0 C201.6,244.7 299.4,234.2 333.9,221.9 C368.3,209.7 388.0,179.8 357.9,166.5 C327.7,153.3 207.5,138.1 153.0,142.6Z"/>
+  </g>
+  <g>
+    <g transform="scale(1.07)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.27s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.63s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b13"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b13)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="15.3s" begin="-9.6s" repeatCount="indefinite" rotate="auto" path="M98.8,173.8 C115.0,155.6 158.7,126.4 181.8,130.9 C204.9,135.4 236.5,182.7 237.6,200.9 C238.7,219.0 213.9,233.5 188.4,240.0 C162.9,246.5 99.6,251.0 84.6,240.0 C69.7,229.0 82.6,191.9 98.8,173.8Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
         <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
         <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
         <g transform="translate(-14,0)">
           <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#e8492f" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.63s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b12"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b12)">
+        <clipPath id="b14"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b14)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#e8492f"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
@@ -377,119 +433,7 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="25.7s" begin="-6.9s" repeatCount="indefinite" rotate="auto" path="M213.1,240.0 C248.6,245.4 348.4,242.5 396.6,240.0 C444.8,237.5 469.7,234.8 502.1,225.1 C534.5,215.4 605.7,193.6 591.1,181.8 C576.6,170.0 472.2,156.1 415.0,154.4 C357.7,152.7 286.2,162.9 247.6,171.7 C209.0,180.5 189.3,196.1 183.6,207.5 C177.8,218.8 177.6,234.6 213.1,240.0Z"/>
-  </g>
-  <g>
-    <g transform="scale(1.07)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.27s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#fbfaf6" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.63s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b13"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b13)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#fbfaf6"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="19.6s" begin="-10.3s" repeatCount="indefinite" rotate="auto" path="M696.3,84.2 C683.7,59.8 644.4,30.0 614.6,30.0 C584.8,30.0 527.1,59.6 517.4,84.4 C507.7,109.3 527.3,163.9 556.1,179.2 C584.9,194.4 666.9,191.8 690.2,176.0 C713.6,160.2 708.9,108.5 696.3,84.2Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b14"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b14)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="9.4s" begin="-0.0s" repeatCount="indefinite" rotate="auto" path="M432.8,133.1 C459.0,126.6 508.3,133.8 535.9,144.6 C563.4,155.4 599.1,182.0 598.1,197.9 C597.2,213.8 559.9,234.1 530.3,240.0 C500.7,245.9 445.7,242.6 420.5,233.3 C395.2,223.9 376.8,200.6 378.8,183.9 C380.9,167.2 406.6,139.7 432.8,133.1Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b15"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b15)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="17.2s" begin="-13.6s" repeatCount="indefinite" rotate="auto" path="M131.6,111.4 C176.6,101.7 252.6,87.8 305.3,89.8 C358.0,91.8 421.8,110.3 448.0,123.4 C474.2,136.5 483.4,154.6 462.6,168.5 C441.7,182.3 379.7,203.0 322.9,206.5 C266.0,210.1 169.2,199.6 121.3,189.9 C73.4,180.2 33.7,161.4 35.4,148.3 C37.1,135.2 86.7,121.2 131.6,111.4Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b16"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b16)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="16.4s" begin="-10.5s" repeatCount="indefinite" rotate="auto" path="M563.8,155.3 C501.0,162.3 453.8,185.2 449.3,199.3 C444.8,213.4 476.5,234.0 537.1,240.0 C597.6,246.0 764.4,249.3 812.7,235.5 C860.9,221.7 868.0,170.6 826.5,157.3 C785.0,143.9 626.7,148.3 563.8,155.3Z"/>
+    <animateMotion dur="12.5s" begin="-9.8s" repeatCount="indefinite" rotate="auto" path="M628.3,123.1 C646.0,108.8 672.2,84.1 652.3,74.1 C632.5,64.0 557.3,64.7 509.3,62.8 C461.3,60.9 388.9,54.4 364.1,62.5 C339.3,70.5 352.9,96.4 360.4,110.9 C367.8,125.5 377.7,141.6 408.8,149.8 C439.8,158.0 509.8,164.6 546.4,160.2 C583.0,155.7 610.7,137.4 628.3,123.1Z"/>
   </g>
   <g>
     <g transform="scale(0.96)">
@@ -506,8 +450,8 @@
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
-        <clipPath id="b17"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b17)">
+        <clipPath id="b15"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b15)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
@@ -517,7 +461,63 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="20.0s" begin="-17.8s" repeatCount="indefinite" rotate="auto" path="M525.2,84.6 C481.9,93.2 412.2,106.2 398.6,125.1 C385.0,144.0 405.8,184.9 443.6,197.8 C481.3,210.6 572.6,206.8 624.9,202.4 C677.2,198.0 728.9,187.2 757.5,171.4 C786.1,155.5 813.2,123.5 796.6,107.2 C780.0,90.8 703.2,77.0 657.9,73.2 C612.7,69.5 568.4,75.9 525.2,84.6Z"/>
+    <animateMotion dur="15.5s" begin="-6.3s" repeatCount="indefinite" rotate="auto" path="M201.3,191.4 C190.5,175.4 223.5,144.0 279.7,135.1 C335.8,126.2 488.2,125.0 538.4,138.0 C588.6,151.0 613.2,197.4 580.9,212.9 C548.6,228.4 407.8,234.6 344.6,231.0 C281.3,227.4 212.1,207.4 201.3,191.4Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b16"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b16)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="9.9s" begin="-2.0s" repeatCount="indefinite" rotate="auto" path="M144.7,143.8 C176.1,153.2 238.1,149.6 263.6,140.1 C289.2,130.7 308.1,100.9 297.9,87.2 C287.7,73.5 239.4,58.5 202.3,58.0 C165.1,57.5 84.5,69.8 74.9,84.2 C65.3,98.5 113.2,134.5 144.7,143.8Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
+        <clipPath id="b17"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b17)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="11.0s" begin="-10.2s" repeatCount="indefinite" rotate="auto" path="M562.3,150.4 C536.1,155.7 500.4,173.0 501.5,184.4 C502.5,195.8 538.3,213.1 568.6,218.6 C598.9,224.2 656.9,224.2 683.2,217.7 C709.5,211.2 730.3,190.4 726.3,179.5 C722.3,168.6 686.5,157.1 659.2,152.2 C631.9,147.4 588.6,145.0 562.3,150.4Z"/>
   </g>
   <g>
     <g transform="scale(0.96)">
@@ -545,7 +545,7 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="15.5s" begin="-11.5s" repeatCount="indefinite" rotate="auto" path="M379.7,168.7 C338.3,171.6 271.6,174.1 241.8,168.8 C212.0,163.5 200.3,146.9 200.9,136.7 C201.4,126.5 215.3,115.2 245.1,107.5 C274.9,99.8 335.0,89.2 379.9,90.3 C424.8,91.4 495.9,103.8 514.3,113.9 C532.7,124.1 512.9,142.2 490.5,151.3 C468.1,160.4 421.1,165.7 379.7,168.7Z"/>
+    <animateMotion dur="24.8s" begin="-0.3s" repeatCount="indefinite" rotate="auto" path="M706.5,148.9 C647.4,155.7 556.2,159.6 495.8,155.4 C435.3,151.2 366.8,136.6 343.7,123.7 C320.6,110.8 321.3,88.2 357.1,77.9 C392.8,67.7 484.2,64.7 558.1,62.3 C632.0,59.8 751.8,54.6 800.5,63.2 C849.1,71.9 865.7,100.0 850.0,114.3 C834.3,128.6 765.5,142.0 706.5,148.9Z"/>
   </g>
   <g>
     <g transform="scale(0.96)">
@@ -554,44 +554,16 @@
       </g>
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
         <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#fbfaf6" opacity=".9">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
             <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
           </path>
         </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
         <clipPath id="b19"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
         <g clip-path="url(#b19)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#fbfaf6"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="24.7s" begin="-7.3s" repeatCount="indefinite" rotate="auto" path="M557.8,141.2 C628.3,137.6 773.1,134.5 817.2,147.4 C861.2,160.4 858.7,203.5 822.1,218.9 C785.6,234.3 670.8,239.2 597.7,240.0 C524.6,240.8 417.5,235.5 383.6,223.7 C349.7,211.8 365.2,182.7 394.3,168.9 C423.3,155.2 487.3,144.8 557.8,141.2Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
-        <clipPath id="b20"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b20)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
@@ -601,175 +573,7 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="19.3s" begin="-13.8s" repeatCount="indefinite" rotate="auto" path="M37.5,120.8 C39.4,142.1 95.9,166.3 141.3,178.9 C186.7,191.6 272.5,205.9 309.9,196.8 C347.3,187.7 365.5,147.7 365.5,124.3 C365.5,101.0 349.1,68.8 309.9,56.6 C270.7,44.3 175.6,40.1 130.2,50.8 C84.8,61.5 35.7,99.4 37.5,120.8Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b21"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b21)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="15.9s" begin="-14.1s" repeatCount="indefinite" rotate="auto" path="M395.4,135.1 C418.5,116.8 420.3,78.1 394.7,60.6 C369.1,43.1 281.7,23.0 241.7,30.0 C201.8,37.0 152.7,79.3 155.0,102.6 C157.4,125.9 215.9,164.5 255.9,169.9 C296.0,175.4 372.3,153.3 395.4,135.1Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#e88a3a" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#e88a3a" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#c96a20" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
-        <clipPath id="b22"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b22)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="11.0s" begin="-5.3s" repeatCount="indefinite" rotate="auto" path="M139.1,75.8 C142.7,66.6 161.2,55.2 184.5,49.0 C207.9,42.7 259.2,33.6 279.1,38.3 C299.0,43.0 300.9,65.5 303.8,77.3 C306.6,89.1 309.9,101.2 296.3,109.3 C282.8,117.3 244.7,126.7 222.4,125.9 C200.2,125.0 176.8,112.4 162.9,104.1 C149.0,95.7 135.5,85.0 139.1,75.8Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#e8492f" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b23"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b23)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#e8492f"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="16.5s" begin="-1.2s" repeatCount="indefinite" rotate="auto" path="M412.2,240.0 C433.3,250.3 491.9,246.7 522.0,240.0 C552.1,233.3 578.8,218.7 593.1,199.8 C607.4,180.9 622.4,142.5 607.8,126.7 C593.1,111.0 538.4,107.3 505.4,105.2 C472.4,103.1 428.2,102.1 409.8,114.3 C391.5,126.4 394.8,157.1 395.2,178.0 C395.6,199.0 391.1,229.7 412.2,240.0Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b24"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b24)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="30.4s" begin="-9.4s" repeatCount="indefinite" rotate="auto" path="M465.0,99.5 C437.5,75.3 339.6,37.3 267.1,33.7 C194.6,30.1 69.5,57.6 30.0,77.7 C-9.5,97.9 2.6,134.2 30.0,154.8 C57.4,175.3 127.2,197.0 194.2,201.1 C261.3,205.1 387.2,195.8 432.4,178.9 C477.5,162.0 492.5,123.7 465.0,99.5Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
-        <clipPath id="b25"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b25)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="30.3s" begin="-4.8s" repeatCount="indefinite" rotate="auto" path="M386.9,102.5 C407.4,83.5 518.6,63.9 580.2,61.2 C641.8,58.5 711.5,73.4 756.5,86.4 C801.4,99.4 861.6,123.8 850.0,139.2 C838.4,154.6 752.2,172.7 686.7,178.6 C621.3,184.6 507.2,187.7 457.2,175.0 C407.2,162.3 366.4,121.5 386.9,102.5Z"/>
-  </g>
-  <g>
-    <g transform="scale(0.96)">
-      <g class="shadow" transform="translate(3,5)" opacity=".22">
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
-        <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
-            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
-          </path>
-        </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
-        <clipPath id="b26"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b26)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
-          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
-        </g>
-        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
-        <circle cx="16" cy="2.6" r="1" fill="#111"/>
-      </g>
-    </g>
-    <animateMotion dur="19.8s" begin="-5.9s" repeatCount="indefinite" rotate="auto" path="M304.3,112.5 C326.7,126.2 335.0,148.2 340.8,169.5 C346.6,190.7 359.6,228.2 339.0,240.0 C318.4,251.8 251.7,244.4 217.2,240.0 C182.7,235.6 149.7,230.9 132.0,213.4 C114.3,195.9 98.9,156.1 111.2,135.1 C123.6,114.2 174.1,91.4 206.2,87.6 C238.4,83.8 281.9,98.9 304.3,112.5Z"/>
+    <animateMotion dur="14.2s" begin="-9.9s" repeatCount="indefinite" rotate="auto" path="M264.4,30.0 C230.5,33.5 188.8,38.0 173.8,56.6 C158.9,75.2 154.7,125.8 174.7,141.5 C194.7,157.1 262.1,155.8 293.6,150.4 C325.1,145.0 349.6,128.1 363.6,109.0 C377.5,89.9 393.7,48.8 377.1,35.7 C360.6,22.5 298.3,26.5 264.4,30.0Z"/>
   </g>
   <g>
     <g transform="scale(0.96)">
@@ -786,8 +590,8 @@
           </path>
         </g>
         <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
-        <clipPath id="b27"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
-        <g clip-path="url(#b27)">
+        <clipPath id="b20"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b20)">
           <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
           <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
           <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
@@ -797,7 +601,203 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="31.5s" begin="-6.6s" repeatCount="indefinite" rotate="auto" path="M687.2,123.9 C750.5,125.3 822.9,126.4 850.0,135.4 C877.1,144.4 862.8,164.9 850.0,178.0 C837.2,191.1 820.8,210.5 773.4,214.1 C726.0,217.8 615.8,207.2 565.7,199.8 C515.7,192.4 489.1,181.7 473.2,169.6 C457.2,157.5 434.5,134.7 470.2,127.1 C505.9,119.5 623.9,122.5 687.2,123.9Z"/>
+    <animateMotion dur="12.1s" begin="-12.0s" repeatCount="indefinite" rotate="auto" path="M685.6,185.2 C667.3,172.8 617.8,161.3 584.4,163.3 C551.0,165.3 488.2,185.3 485.1,197.3 C482.0,209.3 531.1,228.7 565.8,235.4 C600.6,242.1 673.7,246.0 693.7,237.6 C713.6,229.2 703.8,197.6 685.6,185.2Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#fbfaf6" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
+        <clipPath id="b21"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b21)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#fbfaf6"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="15.0s" begin="-12.2s" repeatCount="indefinite" rotate="auto" path="M680.3,162.0 C700.6,183.4 692.3,227.0 663.0,240.0 C633.7,253.0 539.0,248.0 504.6,240.0 C470.3,232.0 450.9,213.3 457.0,191.8 C463.1,170.4 503.9,116.4 541.2,111.5 C578.4,106.5 660.0,140.6 680.3,162.0Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#f7b733" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#f7b733" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#ffd36e" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#f7b733"/>
+        <clipPath id="b22"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b22)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f7b733"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#ffd36e"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f7b733" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="19.0s" begin="-0.3s" repeatCount="indefinite" rotate="auto" path="M537.3,131.6 C488.4,123.9 360.6,140.5 324.8,156.3 C288.9,172.1 292.1,212.4 322.4,226.4 C352.7,240.3 457.3,243.9 506.6,240.0 C555.9,236.1 612.8,221.0 618.0,203.0 C623.1,184.9 586.2,139.4 537.3,131.6Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b23"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b23)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="15.4s" begin="-1.8s" repeatCount="indefinite" rotate="auto" path="M376.2,240.0 C347.3,252.8 276.9,250.5 249.7,240.0 C222.4,229.5 213.4,197.8 212.8,177.1 C212.2,156.5 225.1,127.9 246.2,116.0 C267.4,104.1 310.2,97.9 339.7,105.7 C369.1,113.6 417.0,140.8 423.1,163.2 C429.2,185.6 405.1,227.2 376.2,240.0Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#e8492f" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
+        <clipPath id="b24"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b24)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#e8492f"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#e8492f"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#e8492f" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="24.6s" begin="-11.7s" repeatCount="indefinite" rotate="auto" path="M573.5,167.7 C537.4,161.1 522.5,142.5 507.6,126.1 C492.8,109.8 458.1,82.2 484.4,69.5 C510.7,56.7 608.7,48.3 665.5,49.7 C722.3,51.0 794.5,63.6 825.3,77.7 C856.0,91.7 866.9,119.3 850.0,134.0 C833.1,148.7 769.9,160.4 723.9,166.0 C677.8,171.7 609.5,174.4 573.5,167.7Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <clipPath id="b25"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b25)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="15.0s" begin="-4.5s" repeatCount="indefinite" rotate="auto" path="M642.8,116.4 C663.0,128.8 647.3,162.8 636.6,179.1 C625.9,195.4 604.8,208.9 578.6,214.2 C552.4,219.6 497.9,220.6 479.3,211.2 C460.7,201.9 461.0,176.2 467.0,158.4 C473.0,140.6 486.1,111.6 515.4,104.6 C544.7,97.6 622.6,103.9 642.8,116.4Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
+        <clipPath id="b26"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b26)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="16.4s" begin="-7.7s" repeatCount="indefinite" rotate="auto" path="M626.7,214.2 C611.5,226.5 589.5,237.8 564.3,240.0 C539.2,242.2 498.3,237.2 475.6,227.5 C453.0,217.7 425.3,195.4 428.3,181.4 C431.3,167.3 467.8,152.0 493.6,143.1 C519.5,134.3 556.5,124.4 583.5,128.2 C610.5,132.1 648.2,151.9 655.4,166.2 C662.6,180.5 641.9,201.9 626.7,214.2Z"/>
+  </g>
+  <g>
+    <g transform="scale(0.96)">
+      <g class="shadow" transform="translate(3,5)" opacity=".22">
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#02131f"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#fbfaf6" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#fbfaf6" opacity=".9"/>
+        <g transform="translate(-14,0)">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+            <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
+          </path>
+        </g>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#fbfaf6"/>
+        <clipPath id="b27"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
+        <g clip-path="url(#b27)">
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#1d1d1f"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#1d1d1f" opacity=".9"/>
+          <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
+        </g>
+        <circle cx="16" cy="-2.6" r="1" fill="#111"/>
+        <circle cx="16" cy="2.6" r="1" fill="#111"/>
+      </g>
+    </g>
+    <animateMotion dur="27.3s" begin="-3.2s" repeatCount="indefinite" rotate="auto" path="M375.9,157.8 C399.7,141.9 435.4,129.4 475.1,125.4 C514.8,121.4 583.9,120.0 614.2,133.7 C644.5,147.5 665.3,190.2 656.9,207.9 C648.5,225.6 601.6,234.7 563.6,240.0 C525.6,245.3 467.3,243.1 428.8,240.0 C390.2,236.9 341.2,234.8 332.4,221.1 C323.6,207.4 352.2,173.8 375.9,157.8Z"/>
   </g>
   <g>
     <g transform="scale(0.96)">
@@ -825,7 +825,7 @@
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="21.6s" begin="-4.1s" repeatCount="indefinite" rotate="auto" path="M630.3,157.2 C602.6,168.0 584.0,189.8 587.8,203.6 C591.6,217.4 622.9,233.9 653.2,240.0 C683.5,246.1 740.1,243.6 769.7,240.0 C799.3,236.4 821.0,228.6 831.0,218.3 C841.0,208.0 842.4,191.6 829.5,178.4 C816.7,165.2 787.0,142.8 753.8,139.2 C720.6,135.7 658.0,146.5 630.3,157.2Z"/>
+    <animateMotion dur="19.8s" begin="-3.0s" repeatCount="indefinite" rotate="auto" path="M249.7,162.3 C214.7,166.4 188.8,187.6 190.4,200.3 C192.1,213.1 220.6,234.9 259.7,238.7 C298.7,242.4 401.3,233.4 424.8,222.8 C448.3,212.3 430.0,185.5 400.8,175.5 C371.6,165.4 284.8,158.1 249.7,162.3Z"/>
   </g>
   <g>
     <g transform="scale(0.96)">
@@ -834,31 +834,31 @@
       </g>
       <g>
         <animateTransform attributeName="transform" type="rotate" values="-6;6;-6" dur="1.32s" repeatCount="indefinite"/>
-        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#1d1d1f" opacity=".85"/>
-        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#1d1d1f" opacity=".9"/>
+        <path d="M-6,-5 C-9,-11 -13,-12 -11,-6Z M-6,5 C-9,11 -13,12 -11,6Z" fill="#e88a3a" opacity=".85"/>
+        <path d="M8,-5 C6,-12 0,-14 1,-6Z M8,5 C6,12 0,14 1,6Z" fill="#e88a3a" opacity=".9"/>
         <g transform="translate(-14,0)">
-          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#f25c2a" opacity=".9">
+          <path d="M0,0 C-5,-6 -12,-9 -15,-8 C-11,-3 -11,3 -15,8 C-12,9 -5,6 0,0Z" fill="#c96a20" opacity=".9">
             <animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.66s" repeatCount="indefinite"/>
           </path>
         </g>
-        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#1d1d1f"/>
+        <path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z" fill="#e88a3a"/>
         <clipPath id="b29"><path d="M20,0 C14,-7 -4,-8 -14,-3 C-18,-1 -18,1 -14,3 C-4,8 14,7 20,0Z"/></clipPath>
         <g clip-path="url(#b29)">
-          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#fbfaf6"/>
-          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#f25c2a"/>
-          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#fbfaf6" opacity=".9"/>
+          <ellipse cx="11" cy="-1" rx="6" ry="4" fill="#f2a65a"/>
+          <ellipse cx="0" cy="2" rx="7" ry="5" fill="#c96a20"/>
+          <ellipse cx="-9" cy="-2" rx="5" ry="3.5" fill="#f2a65a" opacity=".9"/>
           <path d="M18,0 C10,-2 -8,-2 -16,0" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" fill="none"/>
         </g>
         <circle cx="16" cy="-2.6" r="1" fill="#111"/>
         <circle cx="16" cy="2.6" r="1" fill="#111"/>
       </g>
     </g>
-    <animateMotion dur="22.5s" begin="-3.2s" repeatCount="indefinite" rotate="auto" path="M430.3,117.3 C393.3,109.5 291.0,130.2 260.5,147.6 C230.0,165.0 223.9,206.4 247.2,221.8 C270.4,237.2 360.5,244.6 399.7,240.0 C439.0,235.4 477.5,214.9 482.6,194.4 C487.7,174.0 467.3,125.1 430.3,117.3Z"/>
+    <animateMotion dur="35.8s" begin="-3.8s" repeatCount="indefinite" rotate="auto" path="M153.0,71.7 C193.2,60.9 230.6,55.3 281.0,53.9 C331.4,52.5 423.5,51.9 455.5,63.3 C487.4,74.7 492.3,107.7 472.7,122.5 C453.0,137.3 389.1,144.3 337.4,152.3 C285.7,160.3 211.9,176.1 162.4,170.4 C112.9,164.8 41.9,134.9 40.3,118.4 C38.7,102.0 112.9,82.4 153.0,71.7Z"/>
   </g>
     <rect x="-880" y="0" width="880" height="300" fill="url(#shine)">
       <animate attributeName="x" values="-880;880" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <circle cx="509" cy="137" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="624" cy="132" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="1.7s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="1.7s" repeatCount="indefinite"/></circle><circle cx="425" cy="134" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="3.4s" repeatCount="indefinite"/></circle><circle cx="738" cy="106" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="5.1s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="5.1s" repeatCount="indefinite"/></circle><circle cx="621" cy="227" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="6.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="6.8s" repeatCount="indefinite"/></circle>
+    <circle cx="409" cy="166" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="449" cy="209" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="1.7s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="1.7s" repeatCount="indefinite"/></circle><circle cx="196" cy="52" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="3.4s" repeatCount="indefinite"/></circle><circle cx="152" cy="177" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="5.1s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="5.1s" repeatCount="indefinite"/></circle><circle cx="288" cy="149" r="2" fill="none" stroke="#bff3ff" stroke-width="1.2"><animate attributeName="r" values="2;26" dur="5s" begin="6.8s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="5s" begin="6.8s" repeatCount="indefinite"/></circle>
     <g transform="translate(70,52) rotate(20)"><path d="M0,0 L25.6,-4.5 A26,26 0 1 0 25.6,4.5Z" fill="#2f8f5b" stroke="#1f6b42" stroke-width="1.5"/><path d="M0,0 L11.1,19.1" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-11.0,19.1" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-22.1,0.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-11.1,-19.1" stroke="#256f47" stroke-width="1"/><path d="M0,0 L11.1,-19.1" stroke="#256f47" stroke-width="1"/><g transform="translate(-9.1,-5.2)"><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(0) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(45) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(90) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(135) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(180) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(225) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(270) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(315) translate(0,-5)"/><circle r="3" fill="#ffd36e"/></g></g><g transform="translate(112,92) rotate(130)"><path d="M0,0 L15.8,-2.8 A16,16 0 1 0 15.8,2.8Z" fill="#2f8f5b" stroke="#1f6b42" stroke-width="1.5"/><path d="M0,0 L6.8,11.8" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-6.8,11.8" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-13.6,0.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-6.8,-11.8" stroke="#256f47" stroke-width="1"/><path d="M0,0 L6.8,-11.8" stroke="#256f47" stroke-width="1"/></g><g transform="translate(790,70) rotate(200)"><path d="M0,0 L29.6,-5.2 A30,30 0 1 0 29.6,5.2Z" fill="#2f8f5b" stroke="#1f6b42" stroke-width="1.5"/><path d="M0,0 L12.8,22.1" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-12.7,22.1" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-25.5,0.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-12.8,-22.1" stroke="#256f47" stroke-width="1"/><path d="M0,0 L12.8,-22.1" stroke="#256f47" stroke-width="1"/><g transform="translate(-10.5,-6.0)"><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(0) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(45) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(90) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(135) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(180) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(225) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(270) translate(0,-5)"/><ellipse rx="3.2" ry="7" fill="#f7c6d9" transform="rotate(315) translate(0,-5)"/><circle r="3" fill="#ffd36e"/></g></g><g transform="translate(730,40) rotate(300)"><path d="M0,0 L14.8,-2.6 A15,15 0 1 0 14.8,2.6Z" fill="#2f8f5b" stroke="#1f6b42" stroke-width="1.5"/><path d="M0,0 L6.4,11.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-6.4,11.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-12.8,0.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-6.4,-11.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L6.4,-11.0" stroke="#256f47" stroke-width="1"/></g><g transform="translate(820,200) rotate(80)"><path d="M0,0 L19.7,-3.5 A20,20 0 1 0 19.7,3.5Z" fill="#2f8f5b" stroke="#1f6b42" stroke-width="1.5"/><path d="M0,0 L8.5,14.7" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-8.5,14.7" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-17.0,0.0" stroke="#256f47" stroke-width="1"/><path d="M0,0 L-8.5,-14.7" stroke="#256f47" stroke-width="1"/><path d="M0,0 L8.5,-14.7" stroke="#256f47" stroke-width="1"/></g>
     
     <rect y="256" width="880" height="44" fill="#041a26" opacity=".72"/>
